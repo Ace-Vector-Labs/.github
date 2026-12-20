@@ -1,50 +1,52 @@
 <div align="center">
   <a href="https://www.acevectorlabs.com">
-    <img src="./Logo.svg" alt="Ace Vector Labs Logo" width="120" />
+    <img src="https://cdn.acevectorlabs.com/logo/Logo_88x88.svg" alt="Ace Vector Labs" width="110" />
   </a>
 
-  # Ace Vector Labs
+  <h1>Ace Vector Labs</h1>
 
-  <p align="center">
-    <em>Innovating at the intersection of intelligence, design, and engineering.</em><br />
-    Building cutting-edge digital experiences, scalable software solutions, and intelligent systems.
+  <p>
+    <strong>Intelligence, design and engineering, shipped as software.</strong><br />
+    We build web platforms, automation tools and intelligent systems, from first sketch to production.
   </p>
 
-  <p align="center">
-    <a href="https://www.acevectorlabs.com"><img src="https://img.shields.io/badge/Website-Ace%20Vector%20Labs-blue?style=flat&logo=googlechrome&logoColor=white" alt="Website" /></a>
-    <a href="https://huggingface.co/Ace-Vector-Labs"><img src="https://img.shields.io/badge/Hugging%20Face-Ace%20Vector%20Labs-yellow?style=flat&logo=huggingface&logoColor=white" alt="Hugging Face" /></a>
-    <a href="https://in.linkedin.com/company/ace-vector-labs"><img src="https://img.shields.io/badge/LinkedIn-Ace%20Vector%20Labs-blue?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="https://x.com/acevectorlabs"><img src="https://img.shields.io/badge/X-Ace%20Vector%20Labs-black?style=flat&logo=x&logoColor=white" alt="X" /></a>
-    <a href="https://www.instagram.com/acevectorlabs"><img src="https://img.shields.io/badge/Instagram-Ace%20Vector%20Labs-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
-    <a href="mailto:contact@acevectorlabs.com"><img src="https://img.shields.io/badge/Email-contact%40acevectorlabs.com-red?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
+  <p>
+    <a href="https://www.acevectorlabs.com"><img src="https://img.shields.io/badge/acevectorlabs.com-152025?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+    <a href="https://huggingface.co/Ace-Vector-Labs"><img src="https://img.shields.io/badge/Hugging%20Face-152025?style=for-the-badge&logo=huggingface&logoColor=FFD21E" alt="Hugging Face" /></a>
+    <a href="https://in.linkedin.com/company/ace-vector-labs"><img src="https://img.shields.io/badge/LinkedIn-152025?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://x.com/acevectorlabs"><img src="https://img.shields.io/badge/X-152025?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+    <a href="https://www.instagram.com/acevectorlabs"><img src="https://img.shields.io/badge/Instagram-152025?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
   </p>
 </div>
 
 ---
 
-## 🌐 Who We Are
+## About us
 
-At **Ace Vector Labs**, we build modern web architectures, intelligent automation tools, and scalable digital products. We focus on transforming complex ideas into intuitive, production-ready applications with strong attention to design, performance, and engineering standards.
+Ace Vector Labs turns complex ideas into production-ready products. We care about three things in equal measure:
 
----
+- **Design.** Interfaces that are clear, fast and pleasant to use.
+- **Engineering.** Small, dependable codebases with strong security and performance defaults.
+- **Intelligence.** Automation and AI where it removes real work, not where it adds noise.
 
-## 🚀 Key Projects & Products
+## What we're building
 
-- **[Projects Directory](https://www.acevectorlabs.com/projects)** – Explore our portfolio of client applications, internal tools, and open-source packages.
-- **[Products](https://www.acevectorlabs.com/products)** – Standalone software solutions and digital platforms engineered for scale.
-
----
-
-## 👥 The Team
-
-| Member | GitHub | LinkedIn |
+| Product | What it is | Status |
 | :--- | :--- | :--- |
-| **Ojas Deshpande** | [@OjasD07](https://github.com/OjasD07) | [Profile](https://www.linkedin.com/in/ojasd07/) |
+| **[Vectrade](https://vectrade.acevectorlabs.com)** | Algorithmic trading platform for Indian and US markets. | Coming soon |
 
----
+More on our [projects](https://www.acevectorlabs.com/projects) and [products](https://www.acevectorlabs.com/products) pages.
 
-## 📬 Connect With Us
+## Team
 
-- **Official Website:** [acevectorlabs.com](https://www.acevectorlabs.com/)
-- **General Inquiries:** [contact@acevectorlabs.com](mailto:contact@acevectorlabs.com)
-- **LinkedIn:** [company/ace-vector-labs](https://in.linkedin.com/company/ace-vector-labs)
+| Member | Role | GitHub | LinkedIn |
+| :--- | :--- | :--- | :--- |
+| **[Ojas Deshpande](https://www.ojasdeshpande.in)** | Founder | [@OjasD07](https://github.com/OjasD07) | [ojasd07](https://www.linkedin.com/in/ojasd07/) |
+
+## Work with us
+
+Have a product to build or an idea to test? Write to **[contact@acevectorlabs.com](mailto:contact@acevectorlabs.com)** or visit **[acevectorlabs.com](https://www.acevectorlabs.com)**.
+
+<div align="center">
+  <sub>© Ace Vector Labs</sub>
+</div>
