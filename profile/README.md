@@ -33,7 +33,7 @@ Ace Vector Labs turns complex ideas into production-ready products. We care abou
 
 | Product | What it is | Status |
 | :--- | :--- | :--- |
-| **[Vectrade](https://vectrade.acevectorlabs.com)** | Algorithmic trading platform for Indian and US markets. | Coming soon |
+| **[Vectrade](https://www.vectrade.in)** | Algorithmic trading platform for Indian and US markets. | Coming soon |
 
 More on our [projects](https://www.acevectorlabs.com/projects) and [products](https://www.acevectorlabs.com/products) pages.
 
